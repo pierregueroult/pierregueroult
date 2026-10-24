@@ -9,6 +9,7 @@
            </strong>
         </samp>
         <br/><br/>
+        Less contribution right now because I moved to my own gitlab because yk github is kinda slowwww.
       </p>
     </td>
   </tr>
@@ -17,7 +18,7 @@
       <p align="center">
         <br/>
         <samp>
-          21-year-old <strong>web developer</strong> & CS student. I love crafting sleek websites and automating workflows to make life easier. Passionate about clean code, problem-solving, and making tech work smarter, not harder. Always exploring new technologies, always up for a challenge. Whether it's web development, automation, or something completely out of my comfort zone : I'm in.
+          22-year-old <strong>web developer</strong> & CS student. I love crafting sleek websites and automating workflows to make life easier. Passionate about clean code, problem-solving, and making tech work smarter, not harder. Always exploring new technologies, always up for a challenge. Whether it's web development, automation, or something completely out of my comfort zone : I'm in.
         </samp>
         <br/><br/>
       </p>
