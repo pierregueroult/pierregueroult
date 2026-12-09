@@ -28,4 +28,4 @@
   </tr>
 </table>
 
-<p align="center"><samp><a href="https://pierregueroult.dev">pierregueroult.dev</a> &nbsp;/&nbsp; <a href="https://twitter.com/pierregueroult1">x.com/pierregueroult1</a> &nbsp;/&nbsp; npm: <a href="https://www.npmjs.com/package/next-launch">next-launch</a>, <a href="https://www.npmjs.com/package/@pglabs/next-prisma">next-prisma</a></samp></p>
+<p align="center"><samp><a href="https://pierre.engineering">pierre.engineering</a> &nbsp;/&nbsp; <a href="https://twitter.com/pierregueroult1">x.com/pierregueroult1</a></samp></p>
