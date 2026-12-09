@@ -28,4 +28,4 @@
   </tr>
 </table>
 
-<p align="center"><samp><a href="https://pierre.engineering">pierre.engineering</a> &nbsp;/&nbsp; <a href="https://twitter.com/pierregueroult1">x.com/pierregueroult1</a></samp></p>
+<p align="center"><samp><a href="https://pierre.engineering">pierre.engineering</a> &nbsp;/&nbsp; <a href="https://twitter.com/pierregueroult1">x.com/pierregueroult1</a> &nbsp;/&nbsp; <a href="https://www.altelis.com/">altelis.com</a> &nbsp;/&nbsp; <a href="https://www.livie.info/">livie.info</a></samp></p>
