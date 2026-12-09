@@ -1,4 +1,4 @@
-<p align="center"><img alt="Terminal session with four agents and pierre's AGENTS.md" src="./assets/session.svg" width="100%"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/session-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/session-light.svg"><img alt="Terminal session with four agents and pierre's AGENTS.md" src="./assets/session-light.svg" width="100%"></picture></p>
 
 <table>
   <tr>
