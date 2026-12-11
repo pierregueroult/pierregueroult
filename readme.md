@@ -2,6 +2,11 @@
 
 <table>
   <tr>
+    <td><samp><a href="https://github.com/pierregueroult/personal-website"><strong>personal-website</strong></a></samp></td>
+    <td><samp>The site at pierre.engineering, drawn on a green cutting mat.</samp></td>
+    <td><samp>astro, rust, docker</samp></td>
+  </tr>
+  <tr>
     <td><samp><a href="https://github.com/pierregueroult/k1ss"><strong>k1ss</strong></a></samp></td>
     <td><samp>Self-hosted controller for Linux fleets, K3s clusters, Git and deployments.</samp></td>
     <td><samp>rust, wireguard, k3s</samp></td>
